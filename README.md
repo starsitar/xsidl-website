@@ -6,6 +6,7 @@ Pages: `index.html` (home), `services.html` (Lab Services), `ot.html` (OT Securi
 
 ## Before publishing
 Fill the placeholders: `[EMAIL]`, `[CONTACT EMAIL]`, `[ENGAGEMENT NOTE]`, `[SEMESTER]`, `[YEAR / BRANCH]`, `[FACULTY NAME]`, `[YEAR]`.
+On the home page Board and Advisors cards: `[CHAIR NAME]`, `[BOARD MEMBER NAME]`, `[ADVISOR NAME]`, `[ORGANISATION]`, `[AREA OF EXPERTISE]`, `[Title, organisation]`, `[Short bio]`, `[PHOTO]`.
 
 ## Hosting
 Deployed by Vercel from the `main` branch to xsidl.com. Favicons: `assets/favicon.svg`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`.
