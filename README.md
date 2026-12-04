@@ -5,7 +5,7 @@ Static site for the Super Intelligence Defence Lab (Station Zero), Xavier Instit
 Pages: `index.html` (home), `services.html` (Lab Services), `ot.html` (OT Security), `software-factory.html` (Secure Software Factories).
 
 ## Before publishing
-Fill the placeholders: `[EMAIL]`, `[CONTACT EMAIL]`, `[ENGAGEMENT NOTE]`, `[SEMESTER]`, `[YEAR / BRANCH]`, `[FACULTY NAME]`, `[YEAR]`.
+Fill the placeholders: `[EMAIL]`, `[CONTACT EMAIL]`, `[ENGAGEMENT NOTE]`, `[FACULTY NAME]`, `[YEAR]`.
 On the home page Board and Advisors cards: `[CHAIR NAME]`, `[BOARD MEMBER NAME]`, `[ADVISOR NAME]`, `[ORGANISATION]`, `[AREA OF EXPERTISE]`, `[Title, organisation]`, `[Short bio]`, `[PHOTO]`.
 
 ## Hosting
